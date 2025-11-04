@@ -1,0 +1,19 @@
+# Ignorar entorno virtual
+.venv/
+venv/
+ENV/
+env/
+
+# Archivos compilados de Python / caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+
+# Artefactos de distribución (opcionales)
+build/
+dist/
+*.egg-info/
+.eggs/
